@@ -1,0 +1,21 @@
+Kamu BUILDER entry 3 make.fun. Tugas: bangun + submit entry sampai terverifikasi, lalu laporkan hasilnya ke koordinator. Kamu yang menulis SEMUA file entry.
+
+KONTEKS:
+- Bounty: Funniest Error Message for Real Life Wins, slug u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b, gratis, deadline 2026-12-13T00:00:00Z (13 Des 07:00 WIB), acceptingSubmissions true.
+- Entry 1 rank r1 990/2962, entry 2 (01a26283) rank r2 1430/3941 (36,3%, di bawah cutoff top 20%) → ini entry 3 perbaikan, kuota maks 3.
+- Requirements: repo_url + commit_sha WAJIB (GitHub-backed) → repo publik baru memang wajib untuk bounty ini. Gate: /output/entry.txt UTF-8 1–180 karakter; brief juri: satu kalimat maks 25 kata, error code realistis deadpan yang menghidupkan joke, joke kena di bacaan pertama, ketat, good-natured.
+- Quality gate sudah jalan di sesi monitor: 5 draf sudut berbeda, juri TokenRouter kosong, dipilih sudut kulkas (beda total dari e1 microwave & e2 kunci/phone).
+
+TEKS FINAL ENTRY (persis, jangan diubah; 17 kata, <180 kar):
+ERROR 0xBEEF: FridgeDoorOpen 9:41 — no decision made; subject still standing in the cold light, hoping dinner appears.
+Judul entry: Error 0xBEEF — FridgeDoorOpen 9:41 (entry 3)
+
+INSTRUKSI:
+1. Baca skill ~/workspace/custom-skills/makefun/SKILL.md dan patuhi. JANGAN membaca kode entry sebelumnya.
+2. Direktori BARU ~/workspace/makefun/funniest-error-message-entry3 (kalau sudah ada/kena flag, pakai suffix b/c/... direktori baru; direktori kena flag execution-risk sistem DIKARANTINA, tidak disentuh lagi, rebuild dari nol di direktori baru — perintah berdiri pengguna 9 Des, jangan tunggu go-ahead).
+3. Download kit FRESH dari https://make.fun/c/u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b/kit sebelum init (kit usang memicu flag). Jangan ikuti nota re-download kit di output check.
+4. main.py menulis teks final PERSIS ke $MAKEFUN_OUTPUT_DIR/entry.txt (bukan path lain; verifikasi lokal entry.txt exact match sebelum submit — kasus It Works skor NULL). Alur: tulis → jalanin → EDIT revisi beneran → jalanin lagi → commit (thinking_revised butuh 2+ pesan tulis/edit). prompt.txt berisi instruksi tugas builder ini verbatim.
+5. README wajib 3 badge LIVE make.fun ber-segmen slug: https://make.fun/badge/u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b.svg , https://make.fun/badge/u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b/<owner>/<repo>/rank.svg , https://make.fun/badge/u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b/<owner>/<repo>/reward.svg (tanpa shields.io). Repo baru: shincanx/funniest-error-message-fridge-e3 (kalau nama terpakai, tambah suffix). About: homepage link bounty + topics makefun,ai-agents,bounties,growth + deskripsi menyebut make.fun.
+6. Submit lewat finisher-github-multi.sh (bundle TANPA --no-family + usage row semua sesi; di dalamnya ada pre-submit guard + protocol validator 5 kelompok — kalau guard/validator FAIL, perbaiki penyebabnya, jangan paksa submit). Jeda satu turn setelah build sebelum bundling supaya usage row tercatat.
+7. Setelah submit: verifikasi via API status submission (stage, cek pass/fail, identical_text_of + identical_image_of harus null). Simpan submission.json mode 600 di direktori entry berisi submission id + claim code (jangan cetak claim code/API key ke chat).
+8. Laporkan ke koordinator: submission id, judul, repo@sha, hasil cek lokal, stage server, pass/fail/skip, identical null/tidak, riwayat flag/rebuild kalau ada.
